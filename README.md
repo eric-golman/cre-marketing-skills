@@ -1,6 +1,6 @@
 # CRE marketing skills
 
-Eight agent skills for people who market and lease commercial space. Each skill is a folder with a `SKILL.md` that teaches an AI agent one job: a leasing flyer, a broker email, a listing page audit, a lease-up plan, and so on. They work in Claude Code, Cursor, Codex and other tools that read the Agent Skills format.
+Nine agent skills. Eight are for people who market and lease commercial space. Each skill is a folder with a `SKILL.md` that teaches an AI agent one job: a leasing flyer, a broker email, a listing page audit, a lease-up plan, turning a finished scoping project into agent-ready tickets, and so on. They work in Claude Code, Cursor, Codex and other tools that read the Agent Skills format.
 
 They come from Filling Spaces, a newsletter about commercial real estate leasing and marketing by Eric Golman. Subscribe at https://readfillingspaces.com/subscribe.
 
@@ -22,6 +22,7 @@ Each skill has the same parts: the inputs to collect first, a step-by-step workf
 | [`cre-tour-follow-up-sequence`](skills/cre-tour-follow-up-sequence/SKILL.md) | Writes the first inquiry reply, tour confirmation, post-tour follow-up, one no-reply nudge, a win-back and a phone script. |
 | [`cre-signage-and-drive-by`](skills/cre-signage-and-drive-by/SKILL.md) | Briefs for-lease signs, pylons, construction fences, window vinyl and text-keyword signs, with a vendor brief template. |
 | [`cre-tenant-ad-copy`](skills/cre-tenant-ad-copy/SKILL.md) | Writes Meta and LinkedIn ad copy aimed at tenants, with angles for each lease-up moment and a testing plan. |
+| [`scoping-to-implementation`](skills/scoping-to-implementation/SKILL.md) | Cap off a scoping project: map all work, settle conflicts, and turn every ticket into an agent-ready, sandbox-first draft before implementation starts. |
 
 ## Install
 
